@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f4fbfb;
+  --surface: rgba(255, 255, 255, 0.82);
+  --surface-strong: #ffffff;
+  --border: #d8e6e8;
+  --text: #14313c;
+  --muted: #52707c;
+  --primary: #0d9488;
+  --primary-contrast: #f0fdfa;
+  --taskbar-inset: 0px;
+  --safe-bottom: max(env(safe-area-inset-bottom), var(--taskbar-inset));
+}
+
+.dark {
+  --bg: #05161e;
+  --surface: rgba(9, 24, 33, 0.82);
+  --surface-strong: #0f2530;
+  --border: #1d3b49;
+  --text: #e6f3f5;
+  --muted: #9bb6bf;
+  --primary: #2dd4bf;
+  --primary-contrast: #042f2e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body antialiased;
+    margin: 0;
+    min-height: 100dvh;
+    padding-bottom: var(--safe-bottom);
+    color: var(--text);
+    background:
+      radial-gradient(circle at 0% 0%, rgba(20, 184, 166, 0.18), transparent 30%),
+      radial-gradient(circle at 100% 0%, rgba(249, 115, 22, 0.15), transparent 20%),
+      var(--bg);
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight;
+    color: var(--text);
+  }
+
+  p {
+    color: var(--muted);
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    @apply rounded-2xl shadow-glass backdrop-blur;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white transition duration-200 hover:bg-brand-700;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white/70 px-4 py-2.5 text-sm font-semibold text-slate-700 transition duration-200 hover:bg-white dark:border-slate-600 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.floating-orb {
+  animation: float 6s ease-in-out infinite;
+}

@@ -1,0 +1,159 @@
+[
+  {
+    "courseId": "react-fundamentals",
+    "testId": "rf-final-test",
+    "title": "React Fundamentals Final Assessment",
+    "passingScore": 70,
+    "timeLimitMinutes": 12,
+    "questions": [
+      {
+        "id": "rft-1",
+        "type": "single",
+        "prompt": "What is the recommended way to update state based on previous state?",
+        "options": [
+          { "id": "a", "text": "setCount(count + 1) always" },
+          { "id": "b", "text": "setCount(prev => prev + 1)" },
+          { "id": "c", "text": "Mutate count directly" },
+          { "id": "d", "text": "useEffect for all updates" }
+        ],
+        "correctAnswers": ["b"],
+        "topic": "State"
+      },
+      {
+        "id": "rft-2",
+        "type": "multi",
+        "prompt": "Choose valid React best practices:",
+        "options": [
+          { "id": "a", "text": "Keep components focused" },
+          { "id": "b", "text": "Use keys in lists" },
+          { "id": "c", "text": "Mutate props" },
+          { "id": "d", "text": "Lift state when needed" }
+        ],
+        "correctAnswers": ["a", "b", "d"],
+        "topic": "Architecture"
+      },
+      {
+        "id": "rft-3",
+        "type": "single",
+        "prompt": "What is a side effect in React?",
+        "options": [
+          { "id": "a", "text": "Rendering JSX" },
+          { "id": "b", "text": "Sorting an array literal" },
+          { "id": "c", "text": "Fetching external data" },
+          { "id": "d", "text": "Declaring a variable" }
+        ],
+        "correctAnswers": ["c"],
+        "topic": "Effects"
+      },
+      {
+        "id": "rft-4",
+        "type": "single",
+        "prompt": "Why are keys important in list rendering?",
+        "options": [
+          { "id": "a", "text": "For CSS targeting only" },
+          { "id": "b", "text": "To help React identify changed items" },
+          { "id": "c", "text": "To increase bundle size" },
+          { "id": "d", "text": "They are optional always" }
+        ],
+        "correctAnswers": ["b"],
+        "topic": "Rendering"
+      }
+    ]
+  },
+  {
+    "courseId": "tailwind-mastery",
+    "testId": "tw-final-test",
+    "title": "Tailwind Mastery Final Assessment",
+    "passingScore": 70,
+    "timeLimitMinutes": 10,
+    "questions": [
+      {
+        "id": "twt-1",
+        "type": "single",
+        "prompt": "Which file defines Tailwind custom theme extensions?",
+        "options": [
+          { "id": "a", "text": "vite.config.js" },
+          { "id": "b", "text": "tailwind.config.js" },
+          { "id": "c", "text": "index.html" },
+          { "id": "d", "text": "postcss.config.js" }
+        ],
+        "correctAnswers": ["b"],
+        "topic": "Configuration"
+      },
+      {
+        "id": "twt-2",
+        "type": "multi",
+        "prompt": "Select valid Tailwind state variants:",
+        "options": [
+          { "id": "a", "text": "hover:" },
+          { "id": "b", "text": "focus:" },
+          { "id": "c", "text": "route:" },
+          { "id": "d", "text": "dark:" }
+        ],
+        "correctAnswers": ["a", "b", "d"],
+        "topic": "Variants"
+      },
+      {
+        "id": "twt-3",
+        "type": "single",
+        "prompt": "The class md:px-6 applies at:",
+        "options": [
+          { "id": "a", "text": "All sizes" },
+          { "id": "b", "text": "Only below md" },
+          { "id": "c", "text": "md and larger" },
+          { "id": "d", "text": "Only at exactly md" }
+        ],
+        "correctAnswers": ["c"],
+        "topic": "Responsive"
+      }
+    ]
+  },
+  {
+    "courseId": "ux-research-blueprint",
+    "testId": "ux-final-test",
+    "title": "UX Research Blueprint Final Assessment",
+    "passingScore": 70,
+    "timeLimitMinutes": 9,
+    "questions": [
+      {
+        "id": "uxt-1",
+        "type": "single",
+        "prompt": "What should come first in research planning?",
+        "options": [
+          { "id": "a", "text": "Assumptions and objectives" },
+          { "id": "b", "text": "UI color choices" },
+          { "id": "c", "text": "Shipping code" },
+          { "id": "d", "text": "Analytics dashboard" }
+        ],
+        "correctAnswers": ["a"],
+        "topic": "Planning"
+      },
+      {
+        "id": "uxt-2",
+        "type": "multi",
+        "prompt": "Useful interview tactics include:",
+        "options": [
+          { "id": "a", "text": "Ask open-ended questions" },
+          { "id": "b", "text": "Probe with follow-ups" },
+          { "id": "c", "text": "Lead users to expected answers" },
+          { "id": "d", "text": "Record patterns after sessions" }
+        ],
+        "correctAnswers": ["a", "b", "d"],
+        "topic": "Interviews"
+      },
+      {
+        "id": "uxt-3",
+        "type": "single",
+        "prompt": "Weak areas are best identified by:",
+        "options": [
+          { "id": "a", "text": "Ignoring incorrect answers" },
+          { "id": "b", "text": "Grouping mistakes by topic" },
+          { "id": "c", "text": "Only using completion rates" },
+          { "id": "d", "text": "Changing persona names" }
+        ],
+        "correctAnswers": ["b"],
+        "topic": "Analysis"
+      }
+    ]
+  }
+]

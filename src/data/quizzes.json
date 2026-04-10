@@ -1,0 +1,179 @@
+[
+  {
+    "courseId": "react-fundamentals",
+    "moduleQuizzes": [
+      {
+        "quizId": "rf-quiz-basics",
+        "moduleId": "rf-sec-1",
+        "title": "React Basics Quiz",
+        "timeLimitMinutes": 6,
+        "questions": [
+          {
+            "id": "rf-q1",
+            "type": "single",
+            "prompt": "What does JSX return in React?",
+            "options": [
+              { "id": "a", "text": "HTML string" },
+              { "id": "b", "text": "A description of UI elements" },
+              { "id": "c", "text": "Only DOM nodes" },
+              { "id": "d", "text": "Compiled CSS" }
+            ],
+            "correctAnswers": ["b"],
+            "topic": "JSX"
+          },
+          {
+            "id": "rf-q2",
+            "type": "multi",
+            "prompt": "Which are valid reasons to split UI into components?",
+            "options": [
+              { "id": "a", "text": "Reuse and maintainability" },
+              { "id": "b", "text": "Avoid all props" },
+              { "id": "c", "text": "Better organization" },
+              { "id": "d", "text": "Impossible to test" }
+            ],
+            "correctAnswers": ["a", "c"],
+            "topic": "Components"
+          },
+          {
+            "id": "rf-q3",
+            "type": "single",
+            "prompt": "Props are best described as:",
+            "options": [
+              { "id": "a", "text": "Mutable state inside a component" },
+              { "id": "b", "text": "Read-only inputs from parent" },
+              { "id": "c", "text": "Global CSS variables" },
+              { "id": "d", "text": "Only event handlers" }
+            ],
+            "correctAnswers": ["b"],
+            "topic": "Props"
+          }
+        ]
+      },
+      {
+        "quizId": "rf-quiz-hooks",
+        "moduleId": "rf-sec-2",
+        "title": "Hooks and State Quiz",
+        "timeLimitMinutes": 8,
+        "questions": [
+          {
+            "id": "rf-h1",
+            "type": "single",
+            "prompt": "Which hook stores local component state?",
+            "options": [
+              { "id": "a", "text": "useMemo" },
+              { "id": "b", "text": "useState" },
+              { "id": "c", "text": "useRef" },
+              { "id": "d", "text": "useContext" }
+            ],
+            "correctAnswers": ["b"],
+            "topic": "State"
+          },
+          {
+            "id": "rf-h2",
+            "type": "multi",
+            "prompt": "useEffect can be used for:",
+            "options": [
+              { "id": "a", "text": "Fetching data" },
+              { "id": "b", "text": "Subscribing and cleanup" },
+              { "id": "c", "text": "Declaring routes only" },
+              { "id": "d", "text": "Syncing with external systems" }
+            ],
+            "correctAnswers": ["a", "b", "d"],
+            "topic": "Effects"
+          },
+          {
+            "id": "rf-h3",
+            "type": "single",
+            "prompt": "When does an effect with [] dependency run?",
+            "options": [
+              { "id": "a", "text": "On every render" },
+              { "id": "b", "text": "Only after first render" },
+              { "id": "c", "text": "Before component mounts" },
+              { "id": "d", "text": "Only on unmount" }
+            ],
+            "correctAnswers": ["b"],
+            "topic": "Effects"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "courseId": "tailwind-mastery",
+    "moduleQuizzes": [
+      {
+        "quizId": "tw-quiz-essentials",
+        "moduleId": "tw-sec-1",
+        "title": "Tailwind Essentials Quiz",
+        "timeLimitMinutes": 6,
+        "questions": [
+          {
+            "id": "tw-q1",
+            "type": "single",
+            "prompt": "What does utility-first mean in Tailwind?",
+            "options": [
+              { "id": "a", "text": "Write only CSS files" },
+              { "id": "b", "text": "Compose styles directly with small classes" },
+              { "id": "c", "text": "Use no responsive rules" },
+              { "id": "d", "text": "Disable design tokens" }
+            ],
+            "correctAnswers": ["b"],
+            "topic": "Utilities"
+          },
+          {
+            "id": "tw-q2",
+            "type": "multi",
+            "prompt": "Common responsive prefixes include:",
+            "options": [
+              { "id": "a", "text": "sm:" },
+              { "id": "b", "text": "lg:" },
+              { "id": "c", "text": "hover:" },
+              { "id": "d", "text": "xl:" }
+            ],
+            "correctAnswers": ["a", "b", "d"],
+            "topic": "Responsive"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "courseId": "ux-research-blueprint",
+    "moduleQuizzes": [
+      {
+        "quizId": "ux-quiz-foundations",
+        "moduleId": "ux-sec-1",
+        "title": "UX Research Foundations Quiz",
+        "timeLimitMinutes": 5,
+        "questions": [
+          {
+            "id": "ux-q1",
+            "type": "single",
+            "prompt": "A good interview question should primarily be:",
+            "options": [
+              { "id": "a", "text": "Leading" },
+              { "id": "b", "text": "Open-ended" },
+              { "id": "c", "text": "Biased" },
+              { "id": "d", "text": "Technical only" }
+            ],
+            "correctAnswers": ["b"],
+            "topic": "Interviews"
+          },
+          {
+            "id": "ux-q2",
+            "type": "multi",
+            "prompt": "Usability testing helps you:",
+            "options": [
+              { "id": "a", "text": "Observe real user friction" },
+              { "id": "b", "text": "Validate assumptions" },
+              { "id": "c", "text": "Skip analysis" },
+              { "id": "d", "text": "Prioritize fixes" }
+            ],
+            "correctAnswers": ["a", "b", "d"],
+            "topic": "Usability"
+          }
+        ]
+      }
+    ]
+  }
+]
